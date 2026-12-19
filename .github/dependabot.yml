@@ -7,6 +7,10 @@ updates:
     allow:
       - dependency-type: all
     groups:
+      # Keep CodeQL init and analyze on the same release.
+      codeql:
+        patterns:
+          - "github/codeql-action/*"
       dependencies:
         patterns:
           - "*"
